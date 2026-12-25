@@ -110,6 +110,14 @@
     </Preference>
 
     <Preference
+        android:key="freeform_scaling_apps"
+        android:title="@string/freeform_scaling_apps_title"
+        android:summary="@string/summary_placeholder"
+        android:order="19"
+        android:fragment="com.android.settings.applications.FreeformScalingAppsFragment"
+        settings:controller="com.android.settings.applications.FreeformScalingAppsPreferenceController"/>
+
+    <Preference
         android:key="special_access"
         android:fragment="com.android.settings.applications.specialaccess.SpecialAccessSettings"
         android:title="@string/special_access"

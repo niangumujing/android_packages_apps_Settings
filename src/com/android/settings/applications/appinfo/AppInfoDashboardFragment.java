@@ -208,6 +208,11 @@ public class AppInfoDashboardFragment extends DashboardFragment
         pip.setPackageName(packageName);
         pip.setParentFragment(this);
 
+        final AppFreeformScalingPreferenceController freeformScaling =
+                use(AppFreeformScalingPreferenceController.class);
+        freeformScaling.setPackageName(packageName);
+        freeformScaling.setParentFragment(this);
+
         final ExternalSourceDetailPreferenceController externalSource =
                 use(ExternalSourceDetailPreferenceController.class);
         externalSource.setPackageName(packageName);
@@ -231,7 +236,8 @@ public class AppInfoDashboardFragment extends DashboardFragment
         final AdvancedAppInfoPreferenceCategoryController advancedAppInfo =
                 use(AdvancedAppInfoPreferenceCategoryController.class);
         advancedAppInfo.setChildren(Arrays.asList(writeSystemSettings, drawOverlay, pip,
-                externalSource, acrossProfiles, alarmsAndReminders, longBackgroundTasks));
+                freeformScaling, externalSource, acrossProfiles, alarmsAndReminders,
+                longBackgroundTasks));
         advancedAppInfo.setAppEntry(mAppEntry);
 
         final AppLocalePreferenceController appLocale =

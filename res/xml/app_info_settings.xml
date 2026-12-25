@@ -184,6 +184,12 @@
             settings:controller="com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureDetailPreferenceController" />
 
         <Preference
+            android:key="freeform_scaling_mode"
+            android:title="@string/freeform_scaling_mode_title"
+            android:summary="@string/summary_placeholder"
+            settings:controller="com.android.settings.applications.appinfo.AppFreeformScalingPreferenceController" />
+
+        <Preference
             android:key="install_other_apps"
             android:title="@string/install_other_apps"
             android:summary="@string/summary_placeholder"

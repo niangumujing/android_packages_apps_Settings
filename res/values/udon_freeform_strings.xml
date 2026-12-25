@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="freeform_scaling_apps_title">Floating window mode</string>
+    <string name="freeform_scaling_apps_summary_default">All apps use freeform by default</string>
+    <string name="freeform_scaling_apps_summary_count">%1$d app(s) using proportional scaling</string>
+    <string name="freeform_scaling_apps_intro">Apps use freeform (resizable layout) by default. Turn on an app below to use proportional scaling (scales full-screen layout proportionally inside the floating window).</string>
+    <string name="freeform_scaling_mode_title">Floating window mode</string>
+    <string name="freeform_scaling_mode_freeform">Freeform (default)</string>
+    <string name="freeform_scaling_mode_freeform_short">Freeform</string>
+    <string name="freeform_scaling_mode_proportional">Proportional scaling</string>
+    <string name="freeform_scaling_mode_proportional_desc">Proportional scaling (scales full-screen UI)</string>
+</resources>

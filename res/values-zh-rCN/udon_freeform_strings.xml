@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="freeform_scaling_apps_title">浮窗模式</string>
+    <string name="freeform_scaling_apps_summary_default">默认全部应用使用自由浮窗</string>
+    <string name="freeform_scaling_apps_summary_count">已为 %1$d 个应用开启等比浮窗</string>
+    <string name="freeform_scaling_apps_intro">应用默认使用自由浮窗（界面自适应窗口大小）；开启开关后切换为等比浮窗（按全屏比例等比缩放显示）。</string>
+    <string name="freeform_scaling_mode_title">浮窗模式</string>
+    <string name="freeform_scaling_mode_freeform">自由浮窗（默认）</string>
+    <string name="freeform_scaling_mode_freeform_short">自由浮窗</string>
+    <string name="freeform_scaling_mode_proportional">等比浮窗</string>
+    <string name="freeform_scaling_mode_proportional_desc">等比浮窗（按全屏比例缩放）</string>
+</resources>
